@@ -60,6 +60,7 @@
   background: url("../img/IMAGE.png");
   width: 1280px;
   height: 600px;
+
 }
 
 .gift-text {
@@ -70,8 +71,45 @@
   line-height: 68px;
   letter-spacing: 2px;
   text-align: left;
-  padding-top: 164px;
-  padding-left: 129px;
-  width: 316px;
   height: 136px;
+  margin: ;: 164px 835px 22px 129px;
+}
+
+.browse-deals {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  width: 103px;
+  height: 24px;
+  box-sizing: border-box;
+  border: 2px solid rgba(60, 64, 67, 1);
+  border-radius: 4px;
+}
+
+.gift-text-wrapper {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+
+
+}
+
+.browse-the-gift-guide {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  width: 165px;
+  height: 24px;
 }
