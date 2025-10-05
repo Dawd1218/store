@@ -70,7 +70,6 @@
   line-height: 68px;
   letter-spacing: 2px;
   text-align: left;
-  height: 136px;
   padding: 164px 835px 22px 129px;
 }
 
@@ -82,11 +81,11 @@
   line-height: 24px;
   letter-spacing: 0%;
   text-align: center;
-  width: 103px;
-  height: 24px;
-  box-sizing: border-box;
   border: 2px solid rgba(60, 64, 67, 1);
   border-radius: 4px;
+  margin: 0px 46px 176px 149px;
+  padding: 8px 20px;
+  
 }
 
 .gift-text-wrapper {
@@ -97,6 +96,7 @@
   line-height: 24px;
   letter-spacing: 0%;
   text-align: left;
+  padding: 0px 795px 22px 129px;
 }
 
 .browse-the-gift-guide {
@@ -107,6 +107,10 @@
   line-height: 24px;
   letter-spacing: 0%;
   text-align: center;
-  width: 165px;
-  height: 24px;
+  padding: 8px 817px 176px 0px;
+}
+
+.last-two-text {
+  display: flex;
+  justify-content: flex-start;
 }
