@@ -4,6 +4,23 @@
   box-sizing: border-box;
 }
 
+.blue-top-background {
+  width: 1280px;
+  height: 54px;
+  background: rgba(25, 103, 210, 1);
+}
+
+.background-text {
+  color: rgba(255, 255, 255, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0%;
+  text-align: center;
+  padding: 17px;
+}
+
 .googl-img {
   font-size: 24px;
   margin: 17px 0px 15px 20px;
@@ -37,4 +54,24 @@
 
 .question {
   margin-left: 24px;
+}
+
+.gift-wrapper {
+  background: url("../img/IMAGE.png");
+  width: 1280px;
+  height: 600px;
+}
+
+.gift-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 57px;
+  font-weight: 400;
+  line-height: 68px;
+  letter-spacing: 2px;
+  text-align: left;
+  padding-top: 164px;
+  padding-left: 129px;
+  width: 316px;
+  height: 136px;
 }
