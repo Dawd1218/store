@@ -85,7 +85,6 @@
   border-radius: 4px;
   margin: 0px 46px 176px 149px;
   padding: 8px 20px;
-  
 }
 
 .gift-text-wrapper {
@@ -113,4 +112,21 @@
 .last-two-text {
   display: flex;
   justify-content: flex-start;
+}
+
+.gadgets {
+  width: 1280px;
+  height: 645px;
+}
+
+.gadgets-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 79px;
+  padding-bottom: 110px;
 }
