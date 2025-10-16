@@ -117,6 +117,7 @@
 .gadgets {
   width: 1280px;
   height: 645px;
+  position: relative;
 }
 
 .gadgets-text {
@@ -128,5 +129,161 @@
   letter-spacing: 0%;
   text-align: center;
   padding-top: 79px;
-  padding-bottom: 110px;
+  padding-bottom: 90px;
+}
+
+.rectangle {
+  position: absolute;
+  top: 187px;
+  left: 129px;
+}
+
+.watch {
+  position: absolute;
+  left: 129px;
+  top: 207px;
+  z-index: 10;
+}
+
+.new-text {
+  position: absolute;
+  top: 210px;
+  left: 158px;
+  z-index: 20;
+}
+
+.google-text {
+  margin-top: 274px;
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 129px;
+  width: 153px;
+}
+
+.rectangle-two {
+  position: absolute;
+  top: 187px;
+  left: 335px;
+}
+
+.phone {
+  position: absolute;
+  top: 207px;
+  left: 335px;
+}
+
+.new-text-two {
+  position: absolute;
+  top: 210px;
+  left: 364px;
+}
+
+.gadgets-wrapper {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.pixel {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-top: 274px;
+  margin-left: 53px;
+  width: 83px;
+}
+
+.rectangle-three {
+  position: absolute;
+  top: 187px;
+  left: 542px;
+}
+
+.pixel-seven {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 124px;
+  margin-top: 274px;
+  width: 52px;
+}
+
+.phone-two {
+  position: absolute;
+  top: 207px;
+  left: 542px;
+}
+
+.new-text-three {
+  position: absolute;
+  top: 210px;
+  left: 571px;
+}
+
+.rectangle-four {
+  position: absolute;
+  top: 187px;
+  left: 749px;
+}
+
+.headphones {
+  position: absolute;
+  top: 207px;
+  left: 740px;
+}
+
+.pixel-buds {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-top: 274px;
+  margin-left: 155px;
+  width: 113px;
+}
+
+.rectangle-five {
+  position: absolute;
+  top: 187px;
+  left: 956px;
+}
+
+.headphones-two {
+  position: absolute;
+  top: 207px;
+  left: 956px;
+}
+
+.new-text {
+  position: absolute;
+  top: 210px;
+  left: 985px;
+}
+
+.nest {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-top: 274px;
+  margin-left: 94px;
+  width: 117px;
 }
