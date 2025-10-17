@@ -287,3 +287,11 @@
   margin-left: 94px;
   width: 117px;
 }
+
+.br-wrapper {
+  width: 1825px;
+  height: 2px;
+  background: rgba(128, 134, 139, 1);
+  margin-left: 129px;
+  margin-top: 112px;
+}
