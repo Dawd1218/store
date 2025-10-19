@@ -303,9 +303,53 @@
   margin-top: 80px;
   display: flex;
   justify-content: flex-start;
+  border-radius: 28px;
+  background: rgba(248, 249, 250, 1);
 }
 
 .img-nba-class {
   width: 616px;
   height: 616px;
+}
+
+.pixel-class {
+}
+
+.first-nba-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 40px;
+  letter-spacing: 0.5px;
+  text-align: left;
+  margin: 194px 184px 26px 117px;
+  width: 315px;
+  height: 120px;
+}
+
+.second-nba-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin: 0px 110px 30px 117px;
+  width: 389px;
+  height: 72px;
+}
+
+.last-texr-in-nba {
+  margin: 0px 417px 150px 115px;
+  width: 83px;
+  height: 24px;
+  color: rgba(25, 103, 210, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
 }
