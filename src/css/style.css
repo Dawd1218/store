@@ -301,6 +301,160 @@
   height: 692px;
   margin-top: 80px;
   position: relative;
+  display: flex;
+  justify-content: flex-start;
 }
 
+.watch-two {
+  position: absolute;
+  top: 232px;
+  left: 24px;
+}
 
+.google-pixel-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 15px;
+}
+
+.google-card {
+  width: 395px;
+  height: 692px;
+  margin-right: 24px;
+  margin-left: 24px;
+  border-radius: 28px;
+  background: rgba(233, 227, 219, 1);
+}
+
+.help-by-google-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.health-by-fitbit-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+.button-text {
+  border: 2px solid rgb(97, 99, 102);
+  border-radius: 4px;
+  width: 123px;
+  height: 24px;
+  color: rgba(32, 33, 36, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-left: 136px;
+}
+
+.google-wrapper {
+  width: 395px;
+  height: 692px;
+  border-radius: 28px;
+  background: rgba(233, 227, 219, 1);
+  margin-right: 23px;
+}
+
+.googl-image {
+  position: absolute;
+  top: 232px;
+}
+
+.wi-fi-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 15px;
+}
+
+.better-way {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.to-wi-fi {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+.nest-doorbell-wrapper {
+  border-radius: 28px;
+  background: rgba(233, 227, 219, 1);
+  width: 395px;
+  height: 692px;
+}
+
+.google-nest-doorbell {
+  position: absolute;
+  top: 232px;
+}
+
+.google-nest-doorbell-text {
+  color: rgba(60, 64, 67, 1);
+
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.know-more-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.no-charging {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  padding-bottom: 25px;
+}
