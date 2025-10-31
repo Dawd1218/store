@@ -590,5 +590,35 @@
   width: 604px;
   height: 733px;
   margin-left: 12px;
-  
+}
+
+.background-junior-two {
+  position: absolute;
+  top: 322px;
+}
+
+.switch-to-pixel {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  padding-top: 40px;
+  padding-bottom: 15px;
+}
+
+.switch-to-pixel-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-bottom: 25px;
+  width: 331px;
+  height: 144px;
+  margin-left: 137px;
 }
