@@ -514,6 +514,224 @@
   text-align: center;
 }
 
+.allfather-class {
+  width: 1280px;
+  height: 733px;
+  position: relative;
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.allfather-class-is-older-son {
+  margin-left: 24px;
+  margin-right: 12px;
+  width: 604px;
+  height: 733px;
+  background: url("../img/Rectangle\ \(2\).png");
+}
+
+.background-junior {
+  position: absolute;
+  top: 272px;
+  z-index: 1;
+}
+
+.first-little-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.one-price-for {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.all-things-pixel {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 39px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+.button-text-two {
+  color: rgba(32, 33, 36, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  width: 123px;
+  height: 24px;
+  box-sizing: border-box;
+  border: 2px solid rgba(95, 99, 104, 1);
+  border-radius: 4px;
+  margin-left: 240px;
+}
+
+.allfather-class-is-second-son {
+  background: url("../img/Rectangle\ \(3\).png");
+  width: 604px;
+  height: 733px;
+  margin-left: 12px;
+}
+
+.background-junior-two {
+  position: absolute;
+  top: 322px;
+}
+
+.switch-to-pixel {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  padding-top: 40px;
+  padding-bottom: 15px;
+}
+
+.switch-to-pixel-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-bottom: 25px;
+  width: 331px;
+  height: 144px;
+  margin-left: 137px;
+}
+
+.allfather-class {
+  width: 1280px;
+  height: 733px;
+  position: relative;
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.allfather-class-is-older-son {
+  margin-left: 24px;
+  margin-right: 12px;
+  width: 604px;
+  height: 733px;
+  background: url("../img/Rectangle\ \(2\).png");
+}
+
+.background-junior {
+  position: absolute;
+  top: 272px;
+  z-index: 1;
+}
+
+.first-little-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.one-price-for {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.all-things-pixel {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 39px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+.button-text-two {
+  color: rgba(32, 33, 36, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  width: 123px;
+  height: 24px;
+  box-sizing: border-box;
+  border: 2px solid rgba(95, 99, 104, 1);
+  border-radius: 4px;
+  margin-left: 240px;
+}
+
+.allfather-class-is-second-son {
+  background: url("../img/Rectangle\ \(3\).png");
+  width: 604px;
+  height: 733px;
+  margin-left: 12px;
+}
+
+.background-junior-two {
+  position: absolute;
+  top: 322px;
+}
+
+.switch-to-pixel {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  padding-top: 40px;
+  padding-bottom: 15px;
+}
+
+.switch-to-pixel-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-bottom: 25px;
+  width: 331px;
+  height: 144px;
+  margin-left: 137px;
+}
+
 .gadgets-cards {
   width: 1280px;
   height: 270px;
