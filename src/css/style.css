@@ -518,6 +518,7 @@
   width: 1280px;
   height: 270px;
   margin-top: 120px;
+  position: relative;
 }
 
 .shop {
@@ -528,5 +529,75 @@
   line-height: 48px;
   letter-spacing: 0.5px;
   text-align: center;
-  padding-bottom: 43px;
+}
+
+.cameras-image {
+  position: absolute;
+  top: 90px;
+  left: 131px;
+}
+
+.doorbells-image {
+  position: absolute;
+  top: 90px;
+  left: 391px;
+}
+
+.streaming-image {
+  position: absolute;
+  top: 90px;
+  left: 652px;
+}
+
+.packages-image {
+  position: absolute;
+  top: 90px;
+  left: 913px;
+}
+
+.cameras-text {
+  color: rgba(25, 103, 210, 1);
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.25px;
+  margin: 201px 194px 2px 217px;
+}
+
+.doorbells-text {
+  color: rgba(25, 103, 210, 1);
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.25px;
+  margin: 201px 191px 2px 0px;
+}
+
+.text-wrapper {
+  width: 1280px;
+  height: 270px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.streaming-text {
+  color: rgba(25, 103, 210, 1);
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.25px;
+  margin: 201px 190px 2px 0px;
+}
+
+.packages-text {
+  color: rgba(25, 103, 210, 1);
+font-family: Roboto;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+letter-spacing: 0.25px;
+ margin: 201px 215px 2px 0px;
 }
