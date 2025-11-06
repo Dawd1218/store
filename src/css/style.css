@@ -957,9 +957,6 @@
   justify-content: space-between;
 }
 
-.development-image {
-}
-
 .development-text {
   color: rgba(60, 64, 67, 1);
   font-family: Roboto;
@@ -998,4 +995,50 @@
   margin-top: 22px;
   border: 2px solid rgba(60, 64, 67, 1);
   border-radius: 4px;
+}
+
+.tips-from-google-section {
+  width: 1280px;
+  height: 386px;
+  margin-top: 80px;
+}
+
+.tag {
+  font-size: 48px;
+  color: rgba(138, 180, 248, 1);
+  padding: 60px 616px 16px 616px;
+}
+
+.tips-from-google-text {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 40px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  padding: 0px 350px 42px 350px;
+}
+
+.tips-from-google-button {
+  width: 174px;
+  height: 24px;
+  color: rgba(32, 33, 36, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin: 0px 553px 28px 553px;
+}
+
+.email-text {
+  color: rgba(25, 103, 210, 1);
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  text-align: center;
 }
