@@ -957,9 +957,6 @@
   justify-content: space-between;
 }
 
-.development-image {
-}
-
 .development-text {
   color: rgba(60, 64, 67, 1);
   font-family: Roboto;
@@ -1075,4 +1072,34 @@
 .tiktok-icon {
   font-size: 20px;
   margin: 0px 225px 15px 0px;
+}
+
+.the-flag-of-america {
+  margin: 0px 12px 17px 0px;
+  width: 24px;
+  height: 18px;
+}
+
+.footer-icons {
+  display: flex;
+}
+
+.last-text p {
+  padding-left: 40px;
+  padding-bottom: 19px;
+}
+
+.last-text p:first-child {
+  padding: 0px;
+}
+
+.last-text {
+  display: flex;
+  color: rgba(66, 63, 63, 1);
+  font-family: Arial;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0%;
+  text-align: left;
 }
