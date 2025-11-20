@@ -1065,3 +1065,110 @@
   text-align: left;
   padding: 0px 57px 22px 42px;
 }
+
+.footer {
+  width: 1280px;
+  height: 656px;
+}
+
+.footer-text p {
+  padding-left: 840px;
+  padding-bottom: 24px;
+  color: rgba(60, 64, 67, 1);
+  font-family: Arial;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.footer-text p:last-child {
+  padding-bottom: 0px;
+}
+
+.footer-text p:first-child {
+  padding-top: 96px;
+}
+
+.footer-text-two p {
+  padding-left: 51px;
+  padding-bottom: 24px;
+  color: rgba(60, 64, 67, 1);
+  font-family: Arial;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.footer-text-two p:first-child {
+  padding-top: 96px;
+}
+
+.all-footer-text {
+  display: flex;
+}
+
+.br-text {
+  width: 1088px;
+  height: 1px;
+  background: rgba(242, 242, 242, 1);
+  margin: 71px 96px 17px 96px;
+}
+
+.twitter-icon {
+  font-size: 20px;
+  color: rgba(0, 0, 0, 1);
+  margin: 0px 16px 15px 96px;
+}
+
+.instagram-icon {
+  margin: 0px 16px 15px 0px;
+  font-size: 20px;
+}
+
+.facebook-icon {
+  font-size: 20px;
+  margin: 0px 16px 15px 0px;
+}
+
+.youtube-icon {
+  margin: 0px 16px 15px 0px;
+  font-size: 20px;
+}
+
+.tiktok-icon {
+  font-size: 20px;
+  margin: 0px 225px 15px 0px;
+}
+
+.the-flag-of-america {
+  margin: 0px 12px 17px 0px;
+  width: 24px;
+  height: 18px;
+}
+
+.footer-icons {
+  display: flex;
+}
+
+.last-text p {
+  padding-left: 40px;
+  padding-bottom: 19px;
+}
+
+.last-text p:first-child {
+  padding: 0px;
+}
+
+.last-text {
+  display: flex;
+  color: rgba(66, 63, 63, 1);
+  font-family: Arial;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0%;
+  text-align: left;
+}
